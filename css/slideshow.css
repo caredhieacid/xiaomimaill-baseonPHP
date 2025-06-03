@@ -1,0 +1,84 @@
+.slideshow {
+    height: 460px;
+    position: relative;
+    overflow: hidden;
+    width: 1226px;
+}
+
+.slideshow img {
+    width: 1226px;
+    height: 460px;
+    display: block;
+    margin: 0 auto;
+}
+
+.slideshow .sli-ul {
+    position: absolute;
+    left: 0;
+    width: 100%;
+}
+
+.slideshow .sli-ul li {
+    float: left;
+    text-align: center;
+    width: 100%;
+}
+
+.slideshow .left,
+.slideshow .right {
+    position: absolute;
+    width: 41px;
+    height: 69px;
+    top: 50%;
+    margin-top: -35px;
+    cursor: pointer;
+    z-index: 22;
+}
+
+.slideshow .left {
+    left: 0;
+    background: url(../images/icon-slides.png) no-repeat -84px 50%;
+}
+
+.slideshow .right {
+    right: 0;
+    background: url(../images/icon-slides.png) no-repeat -125px 50%;
+}
+
+.slideshow .left:hover {
+    background-position: 0 50%;
+}
+
+.slideshow .right:hover {
+    background-position: -42px 50%;
+}
+
+.sli-box {
+    position: absolute;
+    right: 30px;
+    bottom: 20px;
+    z-index: 22;
+    text-align: right;
+}
+
+.sli-box a {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin: 0 4px;
+    border: 2px solid rgba(255,255,255,.3);
+    border-radius: 10px;
+    background: rgba(0,0,0,.4);
+}
+
+.sli-box a:hover {
+    background: rgba(255,255,255,.4);
+    border-color: rgba(0,0,0,.4);
+}
+
+.slideshow a.boxA {
+    width: 8px;
+    height: 8px;
+    border: 2px solid rgba(255,255,255,.3);
+    background: rgba(0,0,0,.4);
+}

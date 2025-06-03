@@ -1,0 +1,528 @@
+/* 全局容器和布局类 */
+.container {
+    width: 1226px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.container.w {
+    width: 1226px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* 清除浮动 */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* 浮动类 */
+.fl {
+    float: left;
+}
+
+.fr {
+    float: right;
+}
+
+/* 导航栏基础样式 */
+.header {
+    position: relative;
+    z-index: 20;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.site-topbar {
+    position: relative;
+    z-index: 30;
+    height: 40px;
+    width: 100%;
+    min-width: 1226px;
+    font-size: 12px;
+    background: #333;
+    color: #b0b0b0;
+}
+
+.site-topbar .container {
+    position: relative;
+    height: 40px;
+}
+
+.topbar-nav {
+    height: 40px;
+    line-height: 40px;
+    float: left;
+    margin-right: 15px;
+    white-space: nowrap;
+}
+
+.topbar-nav a {
+    display: inline-block;
+    height: 40px;
+    line-height: 40px;
+    color: #b0b0b0;
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+.topbar-nav span {
+    margin: 0 0.5em;
+    color: #424242;
+}
+
+.topbar-nav a:hover {
+    color: #fff;
+}
+
+
+/* site-header */
+
+.site-header {
+    position: relative;
+    height: 100px;
+    z-index: 20;
+}
+
+.head-logo {
+    width: 62px;
+    margin-top: 22px;
+}
+
+.head-logo .logo {
+    position: relative;
+    width: 55px;
+    height: 55px;
+    display: block;
+    background-color: #ff6700;
+    overflow: hidden;
+}
+
+.head-logo .logo::before,
+.head-logo .logo::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 55px;
+    height: 55px;
+    content: "";
+    transition: all .2s;
+    transform-origin: 50% 50%;
+    /* transform: translateZ(0); */
+}
+
+.head-logo .text {
+    text-align: left;
+    text-indent: -9999em;
+}
+
+.head-logo .logo::before {
+    background: url(../images/mi-logo.png) no-repeat 50% 50%;
+    opacity: 1;
+}
+
+.head-logo .logo::after {
+    background: url(../images/mi-home.png) no-repeat 50% 50%;
+    opacity: 0;
+    margin-left: -55px;
+}
+
+.head-logo .logo:hover::after,
+.head-logo .logo:hover::before {
+    transform: translate3d(55px, 0, 0);
+    opacity: 1;
+}
+
+
+/* header-nav */
+
+.header-nav {
+    width: 850px;
+}
+
+.header-nav .nav-list {
+    z-index: 10;
+    float: left;
+    width: 1100px;
+    height: 88px;
+    margin: 0;
+    padding: 12px 0 0 30px;
+    font-size: 16px;
+}
+
+.header-nav .nav-list>li {
+    float: left;
+}
+
+.header-nav .nav-list .link {
+    display: block;
+    padding: 26px 10px 38px;
+    color: #333;
+    transition: color .2s;
+}
+
+.header-nav .nav-list .link:hover {
+    color: #ff6700;
+}
+
+/* 移除分类菜单相关样式，因为它现在在轮播图区域 */
+
+.category-list .commodity .com-ul {
+    float: left;
+    width: 248px;
+    padding: 2px 0;
+    height: 458px;
+}
+
+.commodity .com-li {
+    width: 265px;
+    height: 76px;
+    float: left;
+}
+
+.commodity .com-li img {
+    vertical-align: middle;
+    float: left;
+    margin-right: 12px;
+}
+
+.commodity .com-li .text {
+    float: left;
+    width: 172px;
+    line-height: 40px;
+    /*规定段落文本不换行*/
+    white-space: nowrap;
+    /* 文本溢出显示省略符号来代表被修剪的文本 */
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+
+/* 搜索框 */
+
+.header-search {
+    width: 296px;
+    margin-top: 25px;
+}
+
+.header-search .search-form {
+    position: relative;
+    width: 296px;
+    height: 50px;
+    z-index: 20;
+}
+
+.header-search .search-form .search-text,
+.search-btn {
+    position: absolute;
+    top: 0;
+    border: 1px solid #e0e0e0;
+    outline: 0;
+    transition: all .2s;
+}
+
+.header-search .search-form .search-text.allBorder,
+.search-btn.allBorder {
+    border: 1px solid #ff6700;
+}
+
+.search-form .search-btn {
+    right: 0;
+    z-index: 2;
+    width: 52px;
+    height: 50px;
+    font-size: 20px;
+    line-height: 24px;
+    background: #fff;
+    color: #616161;
+    cursor: pointer;
+}
+
+.search-form .search-text {
+    right: 51px;
+    z-index: 1;
+    width: 223px;
+    height: 48px;
+    padding: 0 10px;
+    font-size: 14px;
+    line-height: 48px;
+}
+
+.search-form .search-btn:hover {
+    background-color: #ff6700;
+}
+
+
+/* nav - js -css */
+
+.site-header .header-nav-menu.menuHeight {
+    height: 229px;
+}
+
+.site-header .header-nav-menu {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    z-index: 24;
+    width: 100%;
+    height: 0;
+    border-top: 1px solid #e0e0e0;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, .18);
+    transition: box-shadow .2s, height .3s, -webkit-box-shadow .2s;
+    display: none;
+}
+
+.header-nav-menu ul {
+    height: 229px;
+}
+
+.header-nav-menu .menu-nav {
+    float: left;
+    width: 180px;
+    padding: 35px 12px 0;
+    text-align: center;
+    position: relative;
+}
+
+.header-nav-menu .nav-item {
+    position: relative;
+}
+
+.header-nav-menu .figure {
+    width: 160px;
+    height: 110px;
+    margin: 0 auto 16px;
+    text-align: center;
+}
+
+.header-nav-menu .menu-nav p,
+.menu-nav .title {
+    font-size: 12px;
+}
+
+.header-nav-menu .menu-nav .title {
+    line-height: 20px;
+    color: #333;
+}
+
+.header-nav-menu .menu-nav p {
+    line-height: 20px;
+    color: #ff6700;
+}
+
+.header-nav-menu .container {
+    height: 229px;
+}
+
+#header-title {
+    visibility: hidden;
+    position: relative;
+}
+
+.header-nav-menu .menu-nav em {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    border-right: 1px solid #e0e0e0;
+    height: 90px;
+}
+
+/* 购物车下拉菜单 */
+.site-shop {
+    position: relative;
+}
+
+.j-menu {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 320px;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    z-index: 31;
+    display: none;
+}
+
+.site-shop:hover .j-menu {
+    display: block;
+}
+
+/* 购物车列表样式 */
+.cart-list {
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.cart-item {
+    padding: 8px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.cart-item-inner {
+    display: flex;
+    align-items: center;
+}
+
+.cart-info {
+    margin-left: 10px;
+    flex: 1;
+}
+
+.cart-total {
+    padding: 10px;
+    border-top: 1px solid #e0e0e0;
+    text-align: right;
+    font-weight: bold;
+}
+
+.cart-view-btn {
+    display: block;
+    padding: 8px;
+    background: #ff6700;
+    color: #fff;
+    text-align: center;
+    margin: 10px;
+    border-radius: 2px;
+}
+
+.cart-view-btn:hover {
+    background: #f25807;
+}
+
+/* 响应式布局 */
+@media screen and (max-width: 1226px) {
+    .container,
+    .container.w {
+        width: 100%;
+        min-width: 1024px;
+        padding: 0 15px;
+    }
+
+    .header-nav .nav-list {
+        width: auto;
+        padding-left: 15px;
+    }
+
+    .site-category {
+        left: 0;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .header-nav {
+        width: 100%;
+    }
+
+    .header-nav .nav-list {
+        width: 100%;
+        padding: 0;
+    }
+
+    .header-nav .nav-list>li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .header-nav .nav-list .link {
+        padding: 20px 10px;
+    }
+
+    .site-category {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .site-category .category-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .site-category .category-list .cat-title {
+        height: auto;
+        line-height: normal;
+        padding: 0 0 10px 0;
+    }
+
+    .site-category .cat-ul {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .commodity .com-li {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        padding: 10px 0;
+    }
+
+    .commodity .com-li img {
+        margin-right: 10px;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .header-search {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .header-search .search-form {
+        height: 40px;
+    }
+
+    .header-search .search-form .search-text {
+        height: 38px;
+        line-height: 38px;
+    }
+
+    .header-search .search-form .search-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    .header-nav-menu {
+        position: static;
+        width: 100%;
+        height: auto;
+        border-top: none;
+        box-shadow: none;
+    }
+
+    .header-nav-menu .menu-nav {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .header-nav-menu .menu-nav p,
+    .header-nav-menu .menu-nav .title {
+        line-height: normal;
+    }
+
+    .header-nav-menu .menu-nav em {
+        height: auto;
+        border-right: none;
+        padding: 0;
+    }
+
+    .j-menu {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .cart-list {
+        max-height: 300px;
+    }
+}

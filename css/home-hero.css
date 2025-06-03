@@ -1,0 +1,286 @@
+/*顶部轮播图*/
+.home-hero {
+    margin-bottom: 26px;
+    position: relative;
+}
+
+/* 轮播图 */
+.home-hero .slideshow {
+    margin-left: 0;
+    width: 1226px;
+    height: 460px;
+    overflow: hidden;
+    position: relative;
+}
+
+.home-hero .slideshow img {
+    width: 1226px;
+    height: 460px;
+    display: block;
+}
+
+.home-hero .slideshow .sli-ul {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 7356px;
+}
+
+.home-hero .slideshow .sli-ul li {
+    float: left;
+    width: 1226px;
+    height: 460px;
+    position: relative;
+}
+
+/* 分类菜单 */
+.home-hero .site-category {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 234px;
+    height: 460px;
+    background: rgba(0,0,0,0.6);
+    z-index: 10;
+    display: block !important;
+}
+
+.home-hero .site-category .cat-ul {
+    width: 234px;
+    height: 460px;
+    padding: 20px 0;
+    margin: 0;
+    list-style: none;
+    display: block !important;
+}
+
+.home-hero .site-category .category-list {
+    position: relative;
+    height: 42px;
+}
+
+.home-hero .site-category .cat-title {
+    padding: 0 30px;
+    display: block;
+    height: 42px;
+    line-height: 42px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.home-hero .site-category .cat-title:hover {
+    background: #ff6700;
+}
+
+.home-hero .site-category .cat-title .cat-icon {
+    position: absolute;
+    right: 20px;
+    line-height: 42px;
+    font-size: 16px;
+    color: rgba(255,255,255,.5);
+}
+
+/* 子菜单 */
+.home-hero .site-category .category-list:hover .commodity {
+    display: block;
+}
+
+.home-hero .site-category .commodity {
+    position: absolute;
+    left: 234px;
+    top: 0;
+    width: 992px;
+    height: 460px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-left: 0;
+    display: none;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.18);
+    z-index: 30;
+}
+
+.home-hero .site-category .commodity .com-ul {
+    height: auto;
+    padding: 20px 0;
+}
+
+.home-hero .site-category .commodity .com-li {
+    float: left;
+    width: 248px;
+    height: 76px;
+}
+
+.home-hero .site-category .commodity .com-li a {
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    color: #333;
+    text-decoration: none;
+}
+
+.home-hero .site-category .commodity .com-li:hover {
+    background-color: #f5f5f5;
+}
+
+.home-hero .site-category .commodity .com-li img {
+    width: 40px;
+    height: 40px;
+    margin-right: 12px;
+}
+
+.home-hero .site-category .commodity .com-li .text {
+    font-size: 14px;
+    line-height: 40px;
+}
+
+/* 轮播图箭头 */
+.home-hero .slideshow .left,
+.home-hero .slideshow .right {
+    position: absolute;
+    width: 41px;
+    height: 69px;
+    top: 50%;
+    margin-top: -35px;
+    cursor: pointer;
+    z-index: 9;
+}
+
+.home-hero .slideshow .left {
+    left: 0;
+    background: url(../images/icon-slides.png) no-repeat -84px 50%;
+}
+
+.home-hero .slideshow .right {
+    right: 0;
+    background: url(../images/icon-slides.png) no-repeat -125px 50%;
+}
+
+.home-hero .slideshow .left:hover {
+    background-position: 0 50%;
+}
+
+.home-hero .slideshow .right:hover {
+    background-position: -42px 50%;
+}
+
+/* 轮播图指示器 */
+.home-hero .slideshow .sli-box {
+    position: absolute;
+    right: 30px;
+    bottom: 20px;
+    z-index: 22;
+    text-align: right;
+}
+
+.home-hero .slideshow .sli-box a {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin: 0 4px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    background-color: rgba(0,0,0,0.4);
+    transition: all .2s;
+}
+
+.home-hero .slideshow .sli-box .active {
+    background-color: rgba(255,255,255,0.4);
+    border-color: rgba(0,0,0,0.4);
+}
+
+.home-hero .slideshow .sli-box a:hover {
+    background-color: rgba(255,255,255,0.4);
+    border-color: rgba(0,0,0,0.4);
+}
+
+/* 底部部分 */
+.home-hero .home-sub {
+    margin-top: 14px;
+    margin-left: -14px;
+}
+
+.home-sub .sub-l {
+    width: 234px;
+    margin-left: 14px;
+}
+
+.home-sub .sub-l .l-list {
+    padding: 3px;
+    text-align: center;
+    background: #5f5750;
+}
+
+.home-sub .sub-l .l-list li {
+    position: relative;
+    float: left;
+    width: 70px;
+    height: 82px;
+    padding: 0 3px;
+}
+
+.sub-l .l-list li::before,
+.sub-l .l-list li::after {
+    position: absolute;
+    content: "";
+    background: #665e57;
+}
+
+.sub-l .l-list li::before {
+    top: -1px;
+    left: 6px;
+    width: 64px;
+    height: 1px;
+}
+
+.sub-l .l-list li::after {
+    top: 6px;
+    left: 0;
+    width: 1px;
+    height: 70px;
+}
+
+.sub-l .l-list li>a {
+    display: block;
+    padding-top: 18px;
+    color: #fff;
+    opacity: .7;
+    transition: opacity .2s;
+}
+
+.sub-l .l-list li img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    margin: 0 auto 4px;
+}
+
+.sub-l .l-list li a:hover {
+    opacity: 1;
+}
+
+.home-hero .sub-r {
+    width: 978px;
+    margin-left: 14px;
+}
+
+.home-hero .sub-r li {
+    float: left;
+    width: 316px;
+    height: 170px;
+    margin-left: 15px;
+}
+
+.home-hero .sub-r .first {
+    margin-left: 0;
+}
+
+.home-hero .sub-r .r-list li a {
+    display: block;
+    height: 170px;
+}
+
+.sub-r .r-list li img {
+    display: block;
+    width: 316px;
+    height: 170px;
+}
